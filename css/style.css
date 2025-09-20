@@ -1,0 +1,135 @@
+/* Start Global Rules */
+
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* End Global Rules */
+
+#generate {
+    font-family: arial;
+    font-size: 16px;
+    padding: 10px 9px 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    display: block;
+    margin: 40px auto 0;
+}
+
+#generate:hover {
+    background-color: darkgray;
+}
+
+.main-slider {
+    position: absolute;
+    left: 50%;
+    top: 344px;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+    width: 59%;
+    height: 490px;
+    box-shadow: 0px 0px 16px 0px gray;
+}
+
+.main-slider .slider .image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+}
+
+.main-slider .slider .image.active {
+    left: 0;
+}
+
+.main-slider .slider .image img {
+    width: 100%;
+    height: 100%;
+}
+
+.buttons {
+    margin-top: 523px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 155px) {
+    .buttons {
+        margin-left: 30px;
+        margin-right: 16px;
+    }
+}
+
+.buttons button {
+    margin-right: 26px;
+    font-family: arial;
+    font-size: 16px;
+    padding: 10px 9px 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.buttons button:hover {
+    background-color: darkgray;
+}
+
+.buttons #next {
+    margin-right: 0;
+}
+
+@media (max-width: 155px) {
+    .buttons #next {
+        margin-right: 17px;
+    }
+}
+
+.slider-two {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    height: 488px;
+    position: relative;
+}
+
+.slider-two .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #b3cccc;
+    font-size: 50px;
+    color: #ffffff80;
+    cursor: default;
+    transition: 0.2s;
+}
+
+.slider-two .arrow:hover {
+    background-color: #00000080;
+    color: #FFF;
+}
+
+.slider-two .left {
+    left: -44px;
+}
+
+.slider-two .right {
+    right: -44px;
+}
+
+.slider-two .image {
+    width: 100%;
+    position: absolute;
+    inset: 0;
+    transition: 0.3s;
+}
+
+.slider-two .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
